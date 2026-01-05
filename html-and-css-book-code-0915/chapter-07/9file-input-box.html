@@ -1,0 +1,20 @@
+<html>
+  <head>
+    <title>File Input Box</title>
+  </head>
+  <body>
+    <!-- When allowing user to upload files
+		we need to set the form's method to "post" and the action
+		to the server-side script that will handle the upload. 
+		-->
+    <form action="http://www.example.com/upload.php" method="post">
+      <p>Upload your song in MP3 format:</p>
+      <!-- use file input
+			for allowing user to select a file from their computer 
+			-->
+      <input type="file" name="user-song-mp3" />
+      <!-- submit type - to upload file to the server -->
+      <input type="submit" value="Upload" />
+    </form>
+  </body>
+</html>

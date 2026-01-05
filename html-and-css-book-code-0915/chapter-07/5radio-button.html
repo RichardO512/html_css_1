@@ -1,0 +1,22 @@
+<html>
+  <head>
+    <title>Radio Button</title>
+  </head>
+  <body>
+    <form action="http://www.myweb.com/profile.php">
+      <p>Choose your favorite game genre:</p>
+      <!-- type="radio" -> allows the user to choose or pick
+			 one selection
+			 Always remember that the name attributes 
+			 are the same for all radio buttons in a group 
+			 and it is the one that will be sent to the server
+			 value="" -> the value that will be sent to the server
+			 >>>>>
+			 checked -> preselects a radio button
+			 -->
+      <input type="radio" name="genre" value="Adventure" checked /> Adventure
+      <input type="radio" name="genre" value="Romance" /> Romance
+      <input type="radio" name="genre" value="Music" /> Music
+    </form>
+  </body>
+</html>

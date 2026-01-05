@@ -1,0 +1,33 @@
+<html>
+  <head>
+    <title>Text Input</title>
+  </head>
+  <body>
+    <form action="https://www.example.com/login.php">
+      <p>
+        Username:
+        <!-- input -> is where the form input goes 
+				or where the user types in data 
+				-->
+        <!-- type -> Is the type of the input like,, 
+				password, text, email, etc. only write the correct type
+				so the type="value" are not something we come up
+				it is from the html attribute specification 
+				-->
+        <!-- name -> the value that will be sent to the server
+				so the value or attribute we write here is  anything
+				can be write but it is better to write or follow
+				the best practices of naming conventions. and
+				make sure that the name we write are unique
+				so that it will not conflict with other input names
+				-->
+        <!-- size -> size of the input field 
+				REMEMBER: size are only used in older html versions
+				nowadays it is better to use CSS to style the input field 
+				-->
+        <!-- maxlength -> maximum number of characters allowed -->
+        <input type="text" name="username" size="15" maxlength="30" />
+      </p>
+    </form>
+  </body>
+</html>

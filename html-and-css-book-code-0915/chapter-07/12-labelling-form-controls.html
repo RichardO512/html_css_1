@@ -1,0 +1,22 @@
+<html>
+  <head>
+    <title>Labelling Form Controls</title>
+  </head>
+  <body>
+    <form action="http://www.example.com/subscribe.php">
+      <label for="age">Age: <input type="text" name="age" /></label>
+      <br />
+      <!-- for=""  to look or to make sure the level are
+			 for the value that written inside the for
+			 only do this if the label is not wrapping the input
+			 -->
+      <label for="male"
+        >Male
+        <input type="radio" name="gender" value="male" />
+      </label>
+      <!--  -->
+      <label for="female">Female</label>
+      <input type="radio" name="gender" value="female" />
+    </form>
+  </body>
+</html>

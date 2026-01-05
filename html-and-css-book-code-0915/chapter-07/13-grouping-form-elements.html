@@ -1,0 +1,24 @@
+<html>
+  <head>
+    <title>Grouping Form Elements</title>
+  </head>
+  <body>
+    <form action="http://www.example.com/subscribe.php">
+      <!-- fieldset - is to group input
+			just make sure to use fieldset tag to group related elements together 
+			-->
+      <fieldset>
+        <!-- legend tag - is a tag for fieldset that it tell 
+				 or describe what the fieldset are for. -->
+        <legend>Contact Info</legend>
+        <label
+          >Full name: <input type="text" name="full-name" placeholder="enter your fullname"
+        /></label>
+        <label>Age: <input type="text" name="age" placeholder="Age" /></label>
+        <label>Contact #: <input type="tel" placeholder="Enter contact number" /></label>
+        <label>Address: <input type="text" name="address" /></label>
+        <input type="submit" value="Confirm" />
+      </fieldset>
+    </form>
+  </body>
+</html>

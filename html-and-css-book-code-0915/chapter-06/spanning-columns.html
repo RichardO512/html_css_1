@@ -1,0 +1,44 @@
+<html>
+  <head>
+    <title>Spanning Columns</title>
+    <style type="text/css">
+      table {
+        border: none;
+      }
+      th,
+      td {
+        border: none;
+        background-color: #dddddd;
+        padding: 5px;
+        width: 100px;
+      }
+    </style>
+  </head>
+  <body>
+    <table>
+      <tr>
+        <th></th>
+        <th>9:00Am</th>
+        <th>12:00Am</th>
+        <th>3:00Pm</th>
+        <th>5:30Pm</th>
+      </tr>
+
+      <tr>
+        <th>Monday</th>
+        <!-- colspan="count" make the column expand -->
+        <td colspan="3">Pathfit 2</td>
+        <td>Reading in History</td>
+      </tr>
+      <tr>
+        <th>Tuesday</th>
+        <td colspan="2">Discrete Math</td>
+      </tr>
+      <tr>
+        <th>Wednesday</th>
+        <td colspan="2">Introduction To OS</td>
+        <td colspan="2">Web Design</td>
+      </tr>
+    </table>
+  </body>
+</html>

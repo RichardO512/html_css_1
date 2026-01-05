@@ -1,0 +1,31 @@
+<html>
+  <head>
+    <title>Form Structure</title>
+  </head>
+  <body>
+    <form action="http://www.example.com/subscribe.php" method="get">
+      <!-- Every form need or require action and method attribute -->
+      <!-- action="" ->  the code that usually write here is the
+			 URL of the page on the server that will receive the info
+			 When the form are submitted
+			 -->
+      <!-- method="" -> form can be sent using one of the 
+			methods "get" or "post"
+			get -> values from the form are added to the specific URL
+			in the action	 attribute
+			ideal for short forms(such as search boxes) or
+			when we just want to retrieve data from the server
+			(Not sending info)..
+			>>>>>>>>>>post section<<<<<<<<<<
+			post -> the value will sent  in the HTTP	 request body
+			(Rule of thumb use post method if the form is)
+User upload file, form are long, contains password or sensitive info,
+add info to, or delete info from a database
+			-->
+      <!--  -->
+      <!-- if the method attribute are not used, the form data will be sent
+ using get method -->
+      <p>This is where the form controls will appear.</p>
+    </form>
+  </body>
+</html>
